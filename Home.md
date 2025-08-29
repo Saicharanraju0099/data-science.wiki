@@ -8,7 +8,7 @@ This project is a collection of Python resources, tutorials, and implementations
 
 ---
 
-#📂 Repository Structure
+📂 Repository Structure
 
 The repository is organized into the following sections:
 
